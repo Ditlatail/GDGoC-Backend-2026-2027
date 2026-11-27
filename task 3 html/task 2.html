@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+<h1>Registration Form</h1>
+
+<form>
+
+    <!--  placeholder  : نص خفيف بيظهر جوه الحقل قبل ما المستخدم يكتب حاجة. بيختفي لما يبدأ يكتب. -->
+    <!--  value  : قيمة موجودة فعلاً جوه الحقل من الأول (بتظهر كمحتوى جاهز). -->
+    <!--  required معناها إن الحقل إلزامي. -->
+    <!--  لو المستخدم ما كتبش فيه حاجة، المتصفح مش هيسمحله يضغط Submit وهيظهر رسالة خطأ.  -->
+    <!-- Radio : اختيار خيار واحد فقط من مجموعة  -->
+    <!-- Checkbox : اختيار أكثر من خيار في نفس الوقت -->
+
+
+    <!-- الاسم الكامل -->
+    <label for="full name">Full Name:</label><br>
+    <input type="text" id="full name" name="fullname" placeholder="Enter your full name" required>
+    <br><br>
+
+    <!-- الايميل -->
+    <label for="E-mail">Email:</label><br>
+    <input type="email" id="E-mail" name="email" placeholder="example@gmail.com" required>
+    <br><br>
+
+    <!-- باسوورد -->
+    <label for="password">Password:</label><br>
+    <input type="pasword" id="password" name="password" placeholder="Enter pasword" required>
+    <br><br>
+
+    <!-- رقم التيليفون -->
+    <label for="phone">Phone Number:</label><br>
+    <input type="tell" id="phone" name="phone" placeholder="01xxxxxxxxx">
+    <br><br>
+
+    <!-- يوم الميلاد -->
+    <label for="D.O.B">Date of Birth:</label><br>
+    <input type="date" id="D.O.B" name="dob">
+    <br><br>
+
+    <!-- النوع -->
+    <label>Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+    <br><br>
+
+    <!-- مهارات -->
+    <label>Skills:</label><br>
+    <input type="checkbox" id="html" name="skills" value="html">
+    <label for="html">HTML</label><br>
+
+    <input type="checkbox" id="css" name="skills" value="css">
+    <label for="css">CSS</label><br>
+
+    <input type="checkbox" id="js" name="skills" value="js">
+    <label for="js">JavaScript</label>
+    <br><br>
+
+    <!-- الدول -->
+    <label for="country">Country:</label><br>
+    <select id="country" name="country">
+        <option value="">-- Select Country --</option>
+        <option value="egypt -0*0-<3 ">egypt -0*0-<3 </option>
+        <option value="KOREA">Korea</option>
+        <option value="GERMAN">German</option>
+        <option value="japan">Japan</option>
+    </select>
+    <br><br>
+
+    <!-- حط صورة -->
+    <label for="image">Upload Image:</label><br>
+    <input type="file" id="image" name="image" accept="image/*">
+    <br><br>
+
+    <!-- زرار سابميت-->
+    <input type="submit" value="Register">
+
+</form>
+
+</body>
+</html>
