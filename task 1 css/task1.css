@@ -1,0 +1,85 @@
+p {
+    color: darkblue;
+}
+
+.special {
+    background-color: #e73403;
+    color: darkred;
+    font-weight: bold;
+}
+
+#unique {
+    background-color: #89ff89;
+    color: darkgreen;
+    padding: 8px;
+}
+
+* {
+    font-family: arial, sans-serif;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+.parent > * {
+    border: 1px solid gray;
+    margin: 5px;
+    padding: 5px;
+}
+
+.parent > p {
+    background-color: #0c3340;
+}
+
+.parent > div {
+    background-color: lightpink;
+}
+
+h2 + p {
+    background-color: orange;
+    color: white;
+    padding: 5px;
+}
+
+.first-div + .second-div {
+    background-color: purple;
+    color: white;
+    padding: 8px;
+}
+
+h2 ~ p {
+    border-left: 4px solid red;
+    padding-left: 8px;
+}
+
+.start ~ div {
+    background-color: lightgray;
+    margin: 3px 0;
+    padding: 5px;
+}
+
+h3 ~ span {
+    background-color: #0a6042;
+    padding: 3px 6px;
+    margin: 2px;
+    display: inline-block;
+}
+
+.list p:first-child {
+    background-color: #4caf50;
+    color: white;
+    font-weight: bold;
+}
+
+.list p:last-child {
+    background-color: #f44336;
+    color: white;
+    font-weight: bold;
+}
+
+.list p {
+    padding: 8px;
+    margin: 4px 0;
+    background-color: #f0f0f0;
+}
