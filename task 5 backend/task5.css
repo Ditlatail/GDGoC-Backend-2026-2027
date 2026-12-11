@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0b0e14;
+    padding: 15px;
+}
+
+.section-label {
+    text-align: right;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+.header {
+    background-color: #243447;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.nav a {
+    display: inline-block;
+    color: #e2e8f0;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+.nav a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    background-color: #dbe6f0;
+    text-align: center;
+    padding: 70px 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 14px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #334155;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #93c5fd;
+    color: #0f172a;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background-color: #60a5fa;
+}
+
+.about {
+    background-color: #efece3;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.about-card {
+    display: inline-block;
+    width: 49%;
+    background-color: #ffffff;
+    padding: 35px 25px;
+    border-radius: 10px;
+    text-align: right;
+    vertical-align: middle;
+}
+
+.about-card h2 {
+    font-size: 20px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.about-card p {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.read-more {
+    display: inline-block;
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.about-box {
+    display: inline-block;
+    width: 49%;
+    margin-left: 2%;
+    background-color: #b8c4ce;
+    padding: 65px 20px;
+    border-radius: 10px;
+    text-align: center;
+    color: #334155;
+    vertical-align: middle;
+}
+
+.services {
+    background-color: #f3f4f6;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    width: calc((100% - 80px) / 3);
+    background-color: #ffffff;
+    padding: 35px 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    vertical-align: top;
+}
+
+.middle-card {
+    margin: 0 40px;
+}
+
+.card h3 {
+    font-size: 18px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 14px;
+}
+
+.card-btn {
+    display: inline-block;
+    background-color: #e5e7eb;
+    color: #111827;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.card-btn:hover {
+    background-color: #d1d5db;
+}
+
+.contact {
+    background-color: #e6eef5;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    text-align: right;
+}
+
+.contact-form label {
+    display: none;
+}
+
+.submit-btn {
+    display: block;
+    margin-left: auto;
+    background-color: #bbf7d0;
+    color: #14532d;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #86efac;
+}
+
+.footer {
+    background-color: #243447;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.footer-title {
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.footer p {
+    font-size: 13px;
+    color: #e2e8f0;
+}
+
+@media (max-width: 768px) {
+    .about-card,
+    .about-box {
+        display: block;
+        width: 100%;
+        margin-left: 0;
+        margin-bottom: 15px;
+    }
+
+    .card {
+        display: block;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .middle-card {
+        margin: 0 0 15px 0;
+    }
+}
